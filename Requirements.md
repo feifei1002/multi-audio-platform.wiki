@@ -2,16 +2,21 @@
 
 * A Progress Bar: 
 > A audio progress bar to show the current audio playing progress.
+
 > Showing the total length of audio at the end of the progress bar.
+
 > Showing the start/current time of audio at the beginning of the progress bar.
+
 > Allows user to slide the progress bar.
 
 * Smart State Sync: 
 > A backend that save “time-to-second” data for the playing audio when user clicks stop or switch the audio.
+
 > Use an API to fetch the audio progress saved in the backend when user return to the audio.
 
 * Instant Content Switching: 
 > A button for playing Music.
+
 > A button for playing Podcast.
 
 * Volume Toggle: 
@@ -30,6 +35,7 @@
 
 * Loading Audio:
 > Download the entire audio into current cache before start playing.
+
 > Check the current cache including the audio or not before downloading.
 
 * Playlist UI:
@@ -39,8 +45,11 @@
 
 * Sign-in UI:
 > Placeholder for email.
+
 > Send OTP button.
+
 > Placeholder for OTP.
+
 > Signin/Submit button.
 
 * Sign-up UI:
