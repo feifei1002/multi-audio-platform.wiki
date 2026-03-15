@@ -99,3 +99,5 @@
 > Show loading icon/message/pop-up if audio is not ready.
 
 > Show message if the existing user trying to register.
+
+> Display error messages when input types are wrong or wrong email address.
